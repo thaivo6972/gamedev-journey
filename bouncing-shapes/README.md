@@ -31,15 +31,15 @@ For Visual Studio Code users:\
 ## How to use config.txt
 To create/change anything, type its keyword at the end of every line. For this version, there are 4 keywords: Window, Font, Circle and Rectangle.\
 
-What you should type for each keyword:\
+What you should type for each keyword:
 
-Window Width Height\
+Window Width Height
 
-Font FontName Size ColorR ColorG ColorB\
+Font FontName Size ColorR ColorG ColorB
 
-Circle Name PositionX PositionY VelocityX VelocityY ColorR ColorG ColorB Radius\
+Circle Name PositionX PositionY VelocityX VelocityY ColorR ColorG ColorB Radius
 
-Rectangle Name PositionX PositionY VelocityX VelocityY ColorR ColorG ColorB Width Height\
+Rectangle Name PositionX PositionY VelocityX VelocityY ColorR ColorG ColorB Width Height
 
 ## Conclusion
 I've learned a lot even from a very basic game like this. My next step is to dive deeper into C++ so that I can fully disclose its fundamental before starting with game engines like Unity, Unreal or GoDot.
