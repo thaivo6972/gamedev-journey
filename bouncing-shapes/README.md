@@ -3,8 +3,8 @@
 ## About
 From making games with AI to learning the basic of C++ for game development. This "mini game" allows you to observe shapes bouncing on a window, super fun right? Right... but not just that! The game also allows you to adjust the shapes as will! (well you can only change their name, color, size and speed for now). For anyone who is bored or wants something moving on your screen while working, trust me(don't) this is the game that you are looking for.
 
-##How to run
-Yes the game is extremely simple but it's a pain in the ass to setup. But don't worry I'll walk you through what I've experienced.
+##H ow to run
+Yes the game is extremely simple but it's a pain in the ass to setup. But don't worry I'll walk you through what I've experienced.\n
 
 For Visual Studio Code users:
     1. Download MSYS2: https://www.msys2.org (msys2-x86_64-20261216.exe).
