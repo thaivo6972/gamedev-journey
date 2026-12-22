@@ -1,6 +1,6 @@
-#Bouncing Shapes (Circle and Rectangle for now)
+# Bouncing Shapes (Circle and Rectangle for now)
 
-##About
+## About
 From making games with AI to learning the basic of C++ for game development. This "mini game" allows you to observe shapes bouncing on a window, super fun right? Right... but not just that! The game also allows you to adjust the shapes as will! (well you can only change their name, color, size and speed for now). For anyone who is bored or wants something moving on your screen while working, trust me(don't) this is the game that you are looking for.
 
 ##How to run
@@ -28,7 +28,7 @@ For Visual Studio Code users:
     11. Open imconfig-SFML.h, copy its contents, and paste them near the bottom of imconfig.h
     12. FINALLY and finally, we get to run this triple A game. Ctrl + Shift + B to compile main.cpp and type .\game.exe to run the game.
 
-##How to use config.txt
+## How to use config.txt
 To create/change anything, type its keyword at the end of everyline. For this version, there are 4 keywords: Window, Font, Circle and Rectangle.
 
 What you should type for each keyword:
@@ -41,5 +41,5 @@ Circle Name PositionX PositionY VelocityX VelocityY ColorR ColorG ColorB Radius
 
 Rectangle Name PositionX PositionY VelocityX VelocityY ColorR ColorG ColorB Width Height
 
-##Conclusion
+## Conclusion
 I've learned a lot even from a very basic game like this. My next step is to dive deeper into C++ so that I can fully disclose its fundamental before starting with game engines like Unity, Unreal or GoDot.
